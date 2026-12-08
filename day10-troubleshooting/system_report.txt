@@ -1,0 +1,30 @@
+
+ SYSYTEM UPTIME 
+ 11:46:35 up 28 min,  1 user,  load average: 0.32, 0.58, 0.70
+
+ AVAILABLE RAM AND USED RAM
+               total        used        free      shared  buff/cache   available
+Mem:           4.5Gi       2.3Gi       347Mi       154Mi       2.3Gi       2.2Gi
+Swap:             0B          0B          0B
+
+AVAILABLE DISK SPACE 
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           922M  2.0M  920M   1% /run
+/dev/sda2        25G   12G   12G  50% /
+tmpfs           2.3G     0  2.3G   0% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           2.3G   25M  2.3G   2% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           461M  100K  461M   1% /run/user/1000
+/dev/sr0        6.1G  6.1G     0 100% /run/media/vboxuser/Ubuntu 26.04.1 LTS amd64
+mega:            20G  372K   20G   1% /home/vboxuser/MegaCloud
+
+DIRECTORY SOTRAGES
+1.5K	.
+
+TOP 5 PROCESSES
+    PID TTY          TIME CMD
+   5334 pts/0    00:00:00 bash
+   6448 pts/0    00:00:00 bash
+   6449 pts/0    00:00:00 tee
+   6455 pts/0    00:00:00 ps

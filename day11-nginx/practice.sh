@@ -3,12 +3,17 @@
 # SCRIPT TO PRACTICE THE JOURNALCTL COMMAND
 
 
-echo -e "RECENT 10 LOGS"
+echo -e "\n-----------------------------------------RECENT 10 LOGS------------------------------------------------\n"
 journalctl | tail -n 10
-
-echo -e "RECENT 10 ERROR LOGS"
+i
+echo -e "\n-----------------------------------------RECENT 10 ERROR LOGS------------------------------------------\n"
 journalctl -p err | tail -n 10 | tee errorlog.txt
 
-echo -e "RECENT 10 KERNEL ERROR LOGS"
+echo -e "\n-----------------------------------------RECENT 10 KERNEL ERROR LOGS-----------------------------------\n"
 journalctl -p err | grep -i "kernel" | tail -n 10 
+
+
+
+
+
 

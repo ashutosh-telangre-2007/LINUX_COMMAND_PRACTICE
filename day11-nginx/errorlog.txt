@@ -1,0 +1,10 @@
+Dec 08 11:27:53 Ubuntu systemd[3628]: Failed to start app-gnome-ubuntu\x2dreport\x2don\x2dupgrade-4220.scope - Application launched by gnome-session-service.
+Dec 08 11:27:59 Ubuntu kernel: /dev/sr0: Can't open blockdev
+-- Boot de52591ef76943488d6d7788cf8cb7d1 --
+Dec 23 08:51:55 Ubuntu systemd-udevd[252]: /etc/udev/rules.d/60-vboxadd.rules:1 Failed to resolve user 'vboxadd', ignoring: Unknown user
+Dec 23 08:51:55 Ubuntu systemd-udevd[252]: /etc/udev/rules.d/60-vboxadd.rules:2 Failed to resolve user 'vboxadd', ignoring: Unknown user
+Dec 23 08:52:06 Ubuntu kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* vmwgfx seems to be running on an unsupported hypervisor.
+Dec 23 08:52:06 Ubuntu kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* This configuration is likely broken.
+Dec 23 08:52:06 Ubuntu kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* Please switch to a supported graphics device to avoid problems.
+Dec 23 08:52:43 Ubuntu gdm-password][2981]: gkr-pam: unable to locate daemon control file
+Dec 23 08:52:53 Ubuntu kernel: /dev/sr0: Can't open blockdev
